@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏦 Banking Management System</h1>
+        
+        <div class="account-form">
+            <h2>Create Account</h2>
+            <input type="text" id="accName" placeholder="Account Holder Name">
+            <input type="number" id="initialDeposit" placeholder="Initial Deposit">
+            <button onclick="createAccount()">Create Account</button>
+        </div>
+
+        <div class="transaction-form">
+            <h2>Transactions</h2>
+            <input type="number" id="amount" placeholder="Amount">
+            <button onclick="deposit()">Deposit</button>
+            <button onclick="withdraw()">Withdraw</button>
+        </div>
+
+        <div class="account-info">
+            <h2>Account Details</h2>
+            <div id="accountDisplay">
+                <p>No account created yet</p>
+            </div>
+        </div>
+
+        <div class="history">
+            <h2>Transaction History</h2>
+            <ul id="transactionList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
