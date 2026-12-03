@@ -45,6 +45,7 @@ class User(db.Model):
     full_name = db.Column(db.String(100), nullable=False)
     email = db.Column(db.String(255), unique=True, nullable=False, index=True)
     password_hash = db.Column(db.String(255), nullable=False)
+    is_verified = db.Column(db.Boolean, default=True, nullable=False)
     account_number = db.Column(db.String(20), unique=True, nullable=True, index=True)
     balance = db.Column(db.Numeric(12, 2), default=Decimal("0.00"), nullable=False)
     created_at = db.Column(db.DateTime(timezone=True), default=utcnow)
